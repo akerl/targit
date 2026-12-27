@@ -9,7 +9,7 @@ def upload(file, repo, tag, options)
   puts "Successfully created asset! #{asset.url}"
 end
 
-# rubocop:disable Metrics/BlockLength
+# rubocop:disable-next Metrics/BlockLength
 Mercenary.program(:targit) do |p|
   p.version Targit::VERSION
   p.description 'Tool for adding GitHub release assets'
@@ -41,4 +41,3 @@ Mercenary.program(:targit) do |p|
     end
   end
 end
-# rubocop:enable Metrics/BlockLength

@@ -4,7 +4,7 @@ require 'targit/version'
 
 Gem::Specification.new do |s|
   s.name        = 'targit'
-  s.version     = Targit::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', Targit::VERSION).delete_prefix('v')
 
   s.required_ruby_version = '>= 3.0'
 

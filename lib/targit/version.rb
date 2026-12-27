@@ -3,5 +3,5 @@
 ##
 # Set the version (needed for Mercenary -v)
 module Targit
-  VERSION = '2.5.3'
+  VERSION = Gem.loaded_specs['targit']&.version&.to_s || '0.0.0.dev'
 end

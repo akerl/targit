@@ -25,8 +25,6 @@ Gem::Specification.new do |s|
   s.add_dependency 'octokit', '~> 10.0.0'
 
   s.add_development_dependency 'goodcop', '~> 0.9.9'
-  s.add_development_dependency 'vcr', '~> 6.3.1'
-  s.add_development_dependency 'webmock', '~> 3.25.1'
 
   s.metadata['rubygems_mfa_required'] = 'true'
 end

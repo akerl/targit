@@ -18,9 +18,9 @@ Gem::Specification.new do |s|
   s.files       = `git ls-files`.split
   s.executables = ['targit']
 
-  s.add_dependency 'faraday-multipart', '~> 1.1.1'
+  s.add_dependency 'faraday-multipart', '~> 1.2.0'
   s.add_dependency 'mercenary', '~> 0.4.0'
-  s.add_dependency 'mime-types', '~> 3.7.0'
+  s.add_dependency 'mime-types', '~> 3.7.1'
   s.add_dependency 'octoauth', '~> 2.0.3'
   s.add_dependency 'octokit', '~> 10.0.0'
 
